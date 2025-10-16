@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #video{
+        object-fit: cover;
+        position: fixed;
+        top: 0;
+        right: 0;
+        max-width: 100%;
+        max-height: 100%;
+        min-width: 100%;
+        min-height: 100%;
+        z-index: -1;
+    }
+    nav{
+        display: flex;
+    }
+    .nav2{
+        display: flex;
+        align-items: center;
+    }
+    .nav1{
+        box-shadow: 3px 6px;
+        border-radius: 12px;
+        width: 50vh;
+        padding: 0 30px;
+        font-size: 1.5em;
+        margin: 0 100px;
+        font-weight: bold;
+    }
+    .nav1>h1{
+       color: antiquewhite;
+    }
+    .nav2{
+         box-shadow: 3px 6px;
+        border-radius: 12px;
+        width: 50vh;
+        padding: 0 30px;
+        margin: 0 100px;
+        width: 70vh;
+        height: 20vh;
+    }
+   /* details{
+        color: antiquewhite;
+    }
+    .nav3>detailS>summary,
+    .nav4>details>summary,
+    .nav5>details>summary,
+    .nav6>details>summary,
+    .nav7>details>summary{
+        list-style-type: none;
+        margin: 0 15px;
+    }
+    .nav3>details>li,
+    .nav4>details>li,
+    .nav5>details>li,
+    .nav6>details>li,
+    .nav7>details>li{
+        list-style: none;
+        margin: 8px 8px;
+    }
+    .nav3>details>li>a,
+    .nav4>details>li>a,
+    .nav5>details>li>a,
+    .nav6>details>li>a,
+    .nav7>details>li>a{
+        text-decoration: none;
+        transition: 2s ease;
+    }
+    a:hover{
+        color: aquamarine;
+        transition: 2s ease-in;
+    }*/
+    .card{
+        border-radius: 12px;
+        box-shadow: 6px 6px;
+        width: 90vh;
+        margin: 60px 300px;
+        height: 30vh;
+        padding: 2px 20px;
+    }
+    .card>h1{
+        font-size: 2.4em;
+        color: antiquewhite;
+        margin: 2px 50px;
+        font-weight: bold;
+        font-style: normal;
+    }
+    .card>h2{
+        font-size: 1.7em;
+        color: antiquewhite;
+        margin: 2px 100px;
+    }
+    .card>p{
+        font-size: 1.2em;
+        color: antiquewhite;
+    }
+    .service{
+        background-color: lightblue;
+        position: absolute;
+        left: 0;
+        max-width: 100%;
+        min-width: 100%;
+    }
+    .skill{
+        background-color: lightblue;
+        position: absolute;
+        left: 0;
+        max-width: 100%;
+        min-width: 100%;
+        margin: 30px 0px;
+    }
+    .skill>h1,
+    .service>h1{
+        margin: 12px 480px;
+        font-weight: 900;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 2.5em;
+    }
+    .skill1,
+    .service1{
+        width: 90vh;
+        margin: 2px 400px;
+    }
+    .skill1>p,
+    .service1>p{
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+    #lang{
+        display: flex;
+        margin-top: 300px;
+        color: antiquewhite;
+    }
+    .skill2{
+        margin-top: 200px;
+        display: flex;
+        border: none;
+    }
+    .html,
+    .css,
+    .java,
+    .ui{
+        margin: 0 30px;
+    }
+    .html1,
+    .java1,
+    .css1,
+    .type{
+        width: 44vh;
+        font-size: 1em;
+        border: 2px solid black;
+        height: 6vh;
+        transition: 2s ease-out;
+    }
+    .html1:hover{
+        background-color: aqua;
+        transition: 2s ease-in;
+    }
+    .css1:hover{
+        background-color: aqua;
+        transition: 2s ease-in;
+    }
+    .java1:hover{
+        background-color: aqua;
+        transition: 2s ease-in;
+    }
+    .type:hover{
+        background-color: aqua;
+        transition: 2s ease-in;
+    }
+    .html1>h1,
+    .css1>h1,
+    .java1>h1,
+    .type>h1{
+        margin: 2px 90px;
+    }
+    .html2,
+    .css2,
+    .java2,
+    .ui2{
+        width: 40vh;
+        border: 2px solid black;
+        border-bottom-left-radius: 12px;
+        border-bottom-right-radius: 12px;
+        height: 18vh;
+        font-size: 1.3em;
+        padding: 0 12px;
+    }
+    .skill3{
+        border: 2px solid black;
+        border-top-right-radius: 12px;
+        border-bottom-left-radius: 12px;
+        width: 53vh;
+        margin: 30px 140px;
+        padding: 3px 20px;
+        transition-duration: 5s;
+        transition-timing-function: ease;
+        transition-property: transform;
+        transition-delay: 0s;
+    }
+    .skill4{
+        border: 2px solid black;
+        border-top-left-radius: 12px;
+        border-bottom-right-radius: 12px;
+        width: 53vh;
+        margin: 30px 40px;
+        padding: 3px 20px;
+        transition-duration: 5s;
+        transition-timing-function: ease;
+        transition-property: transform;
+        transition-delay: 0s;
+    }
+    .skill4>label{
+        margin: 0 250px;
+        color: white;
+        font-weight: bold;
+    }
+    .skill3>label{
+        font-weight: bold;
+    }
+    input[type='range']{
+        width: 50vh;
+        transition-property: color;
+        transition-duration: 2s;
+        transition-timing-function: ease;
+        transition-delay: 0s;
+    }
+    input[type="range"]:hover{
+        color: aqua;
+    }
+    .skill3:hover{
+        transform: rotate(10deg);
+    }
+    .skill4:hover{
+        transform: rotate(-10deg);
+    }
+    .footer{
+        background-color: white;
+        height: 30vh;
+        position: absolute;
+        left: 0;
+        max-width: 100%;
+        min-width: 100%;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+    }
+    .footer>h1{
+        font-size: 5em;
+        margin-left: 300px;
+        animation: colorchange 3s  infinite;
+    }
+    @keyframes colorchange{
+        0%{color: red;}
+        50%{color: green;}
+        100%{color: blue;}
+    }
+    html{
+        margin: 0;
+    }
+    img{
+        border-radius: 50%;
+        width: 70vh;
+        height: 50vh;
+        margin: 0 350px;
+    }
+    .image{
+        margin: 20px 0px;
+    }
+    ul{
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+    ul>li{
+        margin: 0 15px;
+        font-size: 1.3em;
+    }
+    ul>li>a{
+        text-decoration: none;
+        color: white;
+        transition: 2s ease-out;
+    }
+    ul>li>a:hover{
+        color: aqua;
+        font-size: 1.5em;
+        transition: 2s ease-out;
+    }
+    @media (max-width: 1200px){
+        body{
+            display: none;
+        }
+    }
+    @media (max-width: 1300px){
+        .card{
+            height: 40vh;
+        }
+        .card>h1{
+            font-size: 2em;
+        }
+        #lang{
+            margin-top: 350px;
+        }
+        .skill{
+            margin-top: 30px;
+        }
+        .html2,
+        .css2,
+        .java2,
+        .ui2{
+            height: 25vh;
+            width: 39vh;
+        }
+        .service>h1{
+            font-size: 1.9em;
+        }
+        .html,
+        .css,
+        .java,
+        .ui{
+            margin: 0 30px;
+        }
+    }
+</style>
+<script>
+    alert("HELLLO WORLD!");
+    console.log("HELLO WORLD");
+    alert("THIS SIGHT CAN ONLY BE VIEWED ON DESKTOP");
+    alert("IF YOU ARE USING A MOBILE DEVICE PLEASE MESSAGE ME ON WHATSAPP:09155464681");
+</script>
+<body>
+    <!----FIRST WEB PAGE BY OGAGA-->
+    <video autoplay muted loop id="video">
+        <source src="video/1851190-uhd_3840_2160_25fps.mp4" type="video/mp4">
+    </video>
+    <nav>
+        <div class="nav1">
+            <h1>WELCOME</h1>
+        </div>
+        <div class="nav2">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="card">
+        <h1>PORTFOLIO WEBSITE</h1>
+        <h2>Front End Developer</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit, nulla aspernatur! Praesentium mollitia dicta minus et accusantium libero nesciunt sint.</p>
+    </div>
+    <div class="service">
+        <h1>OUR SERVICE</h1>
+        <div class="service1">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. At nostrum natus ea quaerat id iusto omnis doloremque cupiditate enim magni architecto quia, quas voluptate eos maiores culpa dignissimos placeat molestiae!</p>
+        </div>
+    </div>
+
+    <div id="lang">
+            <div class="html">
+        <div class="html1">
+            <h1>HTML</h1>
+        </div>
+        <div class="html2">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, perferendis!</p>
+        </div>
+    </div>
+    <div class="css">
+        <div class="css1">
+            <h1>CSS</h1>
+        </div>
+        <div class="css2">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum, laborum?</p>
+        </div>
+    </div>
+    <div class="java">
+        <div class="java1">
+            <h1>JAVA</h1>
+        </div>
+        <div class="java2">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias, consequatur.</p>
+        </div>
+    </div>
+    <div class="ui">
+        <div class="type">
+            <h1>UI/UX</h1>
+        </div>
+        <div class="ui2">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magni, quasi!</p>
+        </div>
+    </div>
+    </div>
+    <div class="skill">
+        <h1>My Skills</h1>
+        <div class="skill1">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur tempore consectetur et dolores iusto excepturi modi expedita nemo debitis! Fugit.</p>
+        </div>
+    </div>
+    <div class="skill2">
+        <div class="skill3">
+            <label>HTML</label><br>
+            <input type="range" value="50"><br><br>
+            <label>CSS</label><br>
+            <input type="range" value="40"><br><br>
+            <label>JAVA</label><br>
+            <input type="range" value="80"><br><br>
+        </div>
+        <div class="skill4">
+             <label>HTML</label><br>
+            <input type="range"  value="50"><br><br>
+            <label>CSS</label><br>
+            <input type="range" value="40"><br><br>
+            <label>JAVA</label><br>
+            <input type="range" value="80"><br><br>
+        </div>
+    </div>
+    
+
+    <div class="image">
+        <img src="image/jonatan-pie-h8nxGssjQXs-unsplash.jpg" alt="">
+    </div>
+    <div class="footer">
+        <h1>THANK YOU😍</h1>
+    </div>
+</body>
+</html>
